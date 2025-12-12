@@ -1,0 +1,7 @@
+gradio
+pandas
+fpdf
+groq
+pymupdf
+Pillow
+pytesseract
